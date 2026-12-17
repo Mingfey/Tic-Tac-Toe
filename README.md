@@ -54,7 +54,7 @@ TTT
 ## Screenshots
 
 ### Menu & Rule-Based AI Opening (`CENTRE`)
-![AI Start](screenshots/screenshots/1000058725.jpg)
+![AI Start](1000058725.jpg)
 ## Documentation
 
 Full academic report covering architecture, algorithms, source code, and test cases: [`Tic_Tac_Toe_Project_Report.pdf`](Tic_Tac_Toe_Project_Report.pdf).
