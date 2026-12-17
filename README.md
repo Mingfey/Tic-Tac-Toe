@@ -3,6 +3,13 @@
 **[▶ Play Live Web Version (GitHub Pages)](https://mingfey.github.io/Tic-Tac-Toe/)**
 
 An integrated Tic-Tac-Toe project combining a **C** application (Two-Player mode, Rule-Based Computer AI, and unified Series Scoreboard), a **16-bit 8086 MASM** assembly module running in **DOSBox** bridged via DOS file I/O, and an interactive **HTML/CSS/JS** web simulator hosted on GitHub Pages.
+## Screenshots
+
+### Live Web Simulator (GitHub Pages)
+![Web Simulator](sc.png)
+
+### Menu & Rule-Based AI Opening (`CENTRE`)
+![AI Start](1000058725.jpg)
 
 ## Features
 
@@ -58,14 +65,6 @@ masm TTT.ASM;
 link TTT.OBJ;
 TTT
 ```
-
-## Screenshots
-
-### Live Web Simulator (GitHub Pages)
-![Web Simulator](sc.png)
-
-### Menu & Rule-Based AI Opening (`CENTRE`)
-![AI Start](1000058725.jpg)
 
 ## Documentation
 
