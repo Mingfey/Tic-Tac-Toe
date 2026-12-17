@@ -1,0 +1,15 @@
+# Compiled binaries and 8086 assembler artifacts
+*.exe
+*.EXE
+*.obj
+*.OBJ
+*.map
+*.MAP
+*.lst
+*.LST
+*.crf
+
+# Runtime bridge and temporary launcher files
+CONFIG.TXT
+MASM_RES.TXT
+_dosbox_ttt.conf
